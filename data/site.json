@@ -1,0 +1,59 @@
+{
+  "zones": {
+    "back": {
+      "antennas": [
+        "A"
+      ],
+      "adjacent": [
+        "display"
+      ]
+    },
+    "display": {
+      "antennas": [
+        "B",
+        "C"
+      ],
+      "adjacent": [
+        "back"
+      ]
+    }
+  },
+  "items": {
+    "E01": "sku-44",
+    "E02": "sku-44",
+    "E03": "sku-88",
+    "E04": "sku-44"
+  },
+  "reader_profiles": {
+    "A": {
+      "range": "short"
+    },
+    "B": {
+      "range": "long"
+    },
+    "C": {
+      "range": "short"
+    }
+  },
+  "stock": {
+    "E01": "back",
+    "E02": "display",
+    "E03": "back",
+    "E04": "display"
+  },
+  "order_channels": [
+    "pickup-desk",
+    "online-hold"
+  ],
+  "wire_fields": {
+    "scan_start": "盘点号 区",
+    "coverage": "盘点号 天线 覆盖",
+    "read": "盘点号 天线 货签 分贝",
+    "move": "货签 起区 目的区 凭证",
+    "lock": "订单号 商品 目标区",
+    "scan_end": "盘点号",
+    "pickup": "订单号 货签",
+    "link": "连接态",
+    "relocate": "货签 区 凭证"
+  }
+}

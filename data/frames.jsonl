@@ -1,0 +1,17 @@
+{"arrival":1,"received":0,"captured":0,"source":"office","type":"scan_start","args":["sx","back"]}
+{"arrival":2,"received":1,"captured":1,"source":"online-hold","type":"lock","args":["R21","sku-44","display"]}
+{"arrival":3,"received":2,"captured":2,"source":"reader","type":"read","args":["sx","A","E01",-44]}
+{"arrival":4,"received":5,"captured":5,"source":"office","type":"coverage","args":["sx","A","partial"]}
+{"arrival":5,"received":5,"captured":5,"source":"office","type":"scan_start","args":["sy","display"]}
+{"arrival":6,"received":6,"captured":6,"source":"reader","type":"read","args":["sy","B","E01",-62]}
+{"arrival":7,"received":6,"captured":6,"source":"reader","type":"read","args":["sy","B","E04",-40]}
+{"arrival":8,"received":7,"captured":7,"source":"office","type":"coverage","args":["sy","B","complete"]}
+{"arrival":9,"received":7,"captured":7,"source":"office","type":"coverage","args":["sy","C","partial"]}
+{"arrival":10,"received":8,"captured":8,"source":"clerk","type":"move","args":["E01","back","display","M55"]}
+{"arrival":11,"received":9,"captured":9,"source":"office","type":"scan_end","args":["sx"]}
+{"arrival":12,"received":10,"captured":10,"source":"clerk","type":"pickup","args":["R21","E02"]}
+{"arrival":13,"received":11,"captured":11,"source":"office","type":"scan_end","args":["sy"]}
+{"arrival":14,"received":11,"captured":4,"source":"reader","type":"read","args":["sx","A","E03",-39]}
+{"arrival":15,"received":11,"captured":7,"source":"reader","type":"read","args":["sy","C","E02",-58]}
+{"arrival":16,"received":17,"captured":17,"source":"online-hold","type":"lock","args":["R22","sku-44","display"]}
+{"arrival":17,"received":18,"captured":18,"source":"office","type":"relocate","args":["E04","back","C201"]}
