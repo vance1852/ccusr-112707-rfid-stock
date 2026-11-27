@@ -11,7 +11,7 @@ class DeviceArchiveTest(unittest.TestCase):
     def test_envelopes_and_payload_widths(self):
         profile = load_profile()
         frames = list(read_frames())
-        self.assertEqual(len(frames), 17)
+        self.assertEqual(len(frames), 19)
         self.assertEqual(set(profile["wire_fields"]), {f["type"] for f in frames})
         self.assertEqual([f["arrival"] for f in frames], list(range(1, len(frames) + 1)))
         self.assertEqual([f["received"] for f in frames], sorted(f["received"] for f in frames))
@@ -34,11 +34,11 @@ class DeviceArchiveTest(unittest.TestCase):
         self.assertEqual([
             (frames[i]["source"], frames[i]["type"], frames[i]["args"][0]) for i in indices
         ], [('reader', 'read', 'sx'), ('reader', 'read', 'sy'), ('clerk', 'move', 'E01')])
-        indices = [1, 8, 11, 14]
+        indices = [1, 8, 12, 16]
         self.assertEqual([
             (frames[i]["source"], frames[i]["type"], frames[i]["args"][0]) for i in indices
         ], [('online-hold', 'lock', 'R21'), ('office', 'coverage', 'sy'), ('clerk', 'pickup', 'R21'), ('reader', 'read', 'sy')])
-        indices = [4, 7, 8, 12]
+        indices = [4, 7, 8, 14]
         self.assertEqual([
             (frames[i]["source"], frames[i]["type"], frames[i]["args"][0]) for i in indices
-        ], [('office', 'scan_start', 'sy'), ('office', 'coverage', 'sy'), ('office', 'coverage', 'sy'), ('office', 'scan_end', 'sy')])
+        ], [('office', 'scan_start', 'sy'), ('office', 'coverage', 'sy'), ('office', 'coverage', 'sy'), ('reader', 'link', 'online')])
